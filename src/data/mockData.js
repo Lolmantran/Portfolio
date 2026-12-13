@@ -204,7 +204,7 @@ export const techCategories = [
   },
   {
     label: "AI & Automation",
-    items: ["TensorFlow", "NumPy", "OpenCV", "Claude Code", "GitHub Copilot"],
+    items: ["NLP", "TensorFlow", "NumPy", "OpenCV", "Claude Code", "GitHub Copilot"],
   },
 ];
 

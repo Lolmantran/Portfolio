@@ -5,6 +5,7 @@ import {
   SiPostgresql, SiMongodb, SiRedis,
   SiTensorflow, SiNumpy, SiOpencv, SiGithub,
 } from 'react-icons/si';
+import { RiSpeakAiFill } from 'react-icons/ri';
 import { techCategories } from '../data/mockData';
 import SectionHeader from './SectionHeader';
 
@@ -43,6 +44,7 @@ const ICON_MAP = {
   "Prompt Engineering":  { Icon: null,          color: "#7C3AED" },
   "Agent Orchestration": { Icon: null,          color: "#0EA5E9" },
   "MCP Server":          { Icon: null,          color: "#10B981" },
+  "NLP":                 { Icon: RiSpeakAiFill, color: "#7C3AED" },
 };
 
 export default function Skills() {
