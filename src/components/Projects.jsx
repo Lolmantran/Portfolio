@@ -33,6 +33,31 @@ function Carousel({ images, slide, setSlide, size = 'card' }) {
   );
 }
 
+// A project with a `video` shows it in place of the screenshot carousel.
+function VideoFrame({ src, title, size = 'card' }) {
+  return (
+    <div
+      className={`project-card__carousel project-card__video${size === 'modal' ? ' project-card__carousel--modal' : ''}`}
+      onClick={e => e.stopPropagation()}
+    >
+      <iframe
+        src={src}
+        title={`${title} demo video`}
+        className="project-card__video-frame"
+        allow="autoplay; fullscreen"
+        allowFullScreen
+        loading="lazy"
+      />
+    </div>
+  );
+}
+
+function ProjectMedia({ project, images, slide, setSlide, size }) {
+  return project.video
+    ? <VideoFrame src={project.video} title={project.title} size={size} />
+    : <Carousel images={images} slide={slide} setSlide={setSlide} size={size} />;
+}
+
 function ProjectModal({ project, onClose }) {
   const images = project.images && project.images.length ? project.images : [''];
   const [slide, setSlide] = useState(0);
@@ -52,7 +77,7 @@ function ProjectModal({ project, onClose }) {
       <div className="pmodal" onClick={e => e.stopPropagation()}>
         <button className="pmodal__close" onClick={onClose} aria-label="Close">&#x2715;</button>
 
-        <Carousel images={images} slide={slide} setSlide={setSlide} size="modal" />
+        <ProjectMedia project={project} images={images} slide={slide} setSlide={setSlide} size="modal" />
 
         <div className="pmodal__body">
           <div className="pmodal__meta">
@@ -98,7 +123,7 @@ function ProjectCard({ project, onOpen }) {
       <h3 className="project-card__title">{project.title}</h3>
       <p className="project-card__subtitle">{project.subtitle}</p>
 
-      <Carousel images={images} slide={slide} setSlide={setSlide} size="card" />
+      <ProjectMedia project={project} images={images} slide={slide} setSlide={setSlide} size="card" />
 
       <p className="project-card__desc">{project.description}</p>
 

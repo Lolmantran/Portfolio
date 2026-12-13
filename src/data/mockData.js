@@ -119,8 +119,21 @@ export const experiences = [
 // ─── Projects ─────────────────────────────────────────────────
 export const projects = [
   {
-    id:          1,
+    id:          5,
     number:      "01",
+    category:    "AI APPLICATION - FINTECH",
+    title:       "DARLA",
+    subtitle:    "AI assistant for card-dispute intake",
+    year:        "2026",
+    description:
+      "DARLA guides bank cardholders through Visa and Mastercard disputes. It reads the uploaded bank statement, asks follow-up questions, assesses receipts and photos with a vision LLM, and gives a bank reviewer a case summary with a recommendation and decision trace. It reached 89.1% correct case outcomes on 165 test conversations, with 100% precision on cases sent to reviewers. I built the LLM customer simulator and evaluation pipeline: a model plays cardholders across 96 scenarios and 7 personas against DARLA's real pipeline, with an LLM judge checking its behaviour. I also built the Next.js frontend and deployed the app on Render and Vercel.",
+    tags: ["Next.js", "FastAPI", "Python", "Claude API", "LangWatch Scenario", "Docker", "Render", "Vercel"],
+    link:  "https://darla-comp3110.vercel.app/",
+    video: "https://drive.google.com/file/d/1tuLml26MdHUQ-7KFVAY39HsKGknRM7_x/preview",
+  },
+  {
+    id:          1,
+    number:      "02",
     category:    "FULL STACK WEB APPLICATION - EDUCATION",
     title:       "VietLearn",
     subtitle:    "Learning Vietnamese with AI",
@@ -132,7 +145,7 @@ export const projects = [
   },
   {
     id:          2,
-    number:      "02",
+    number:      "03",
     category:    "FULL STACK WEB APPLICATION - HEALTHCARE",
     title:       "Doc Cat Portal",
     subtitle:    "Healthcare service support doctors",
@@ -145,7 +158,7 @@ export const projects = [
   },
   {
     id:          3,
-    number:      "03",
+    number:      "04",
     category:    "Frontend React",
     title:       "Gamehub",
     subtitle:    "Frontend React Game",
@@ -158,7 +171,7 @@ export const projects = [
   },
   {
     id:          4,
-    number:      "04",
+    number:      "05",
     category:    "FULL STACK WEB APPLICATION- ECOMMERCE",
     title:       "AirBrb",
     subtitle:    "ECOMMERCE website connect host and customer for AirBnB",
