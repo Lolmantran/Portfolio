@@ -60,13 +60,24 @@ export const personalInfo = {
 // ─── Experience ───────────────────────────────────────────────
 export const experiences = [
   {
+    id: 5,
+    title:       "AI Engineer (Research Scholarship)",
+    company:     "UNSW Taste of Research",
+    type:        "Research Scholarship",
+    startDate:   "Dec 2026",
+    endDate:     "Jun 2027",
+    current:     true,
+    description:
+      "Building a **bidirectional defence-to-civilian translation layer** using **large language models (LLMs)**: aligning paired defence and civilian terminology, **fine-tuning and prompt-tuning** existing models, and evaluating **translation accuracy** and **contextual fidelity**.\nCollaborating with industry partner **Cyndr** on a **UNSW–Cyndr AI capability project funded by Defence Trailblazer**, contributing the translation layer to Cyndr's **ontology transformer** for interpreting user intent across military, research and industry domains.",
+  },
+  {
     id: 1,
     title:       "Software Engineer (Research Scholarship)",
     company:     "UNSW Taste of Research",
     type:        "Research Scholarship",
     startDate:   "Jun 2026",
-    endDate:     "Present",
-    current:     true,
+    endDate:     "Nov 2026",
+    current:     false,
     description:
       "Engineered a **modular image-transmission pipeline** (**JPEG** → **bit-stream packing** → **BPSK modulation** → **AWGN channel** → **decode**) with **configurable quality and noise parameters** for fully reproducible runs.\nBuilt an **automated benchmarking harness** comparing four reconstruction methods (**JPEG baseline**, **SRCNN**, **Cycle-CNN**, **Deep JSCC**) across a full noise sweep, auto-generating **PSNR comparison charts** and metrics.\nRefactored an ad-hoc codebase into **reusable, well-structured modules** and a **self-contained pipeline**, cutting a full experiment re-run from many manual steps down to a **single command**.",
   },
