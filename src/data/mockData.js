@@ -31,14 +31,14 @@ import AirBrbF3           from '../assets/AirBrb/Feature3.png';
 
 // ─── Personal / Hero ──────────────────────────────────────────
 export const personalInfo = {
-  name: "Kei Tran",
+  name: "Nam Khanh Tran",
   tagline: "I build things that matter.",
   description:
-    "Second-year Computer Science student at UNSW. Full-stack software engineer, AWS Certified Solutions Architect, and AI enthusiast. Actively seeking opportunities, so feel free to reach out!",
+    "Final-year Computer Science (AI major) student at UNSW and AI Researcher through UNSW Taste of Research. Full-stack software engineer and AWS Certified Solutions Architect. Actively seeking opportunities, so feel free to reach out!",
   location: "Sydney, Australia",
 
   // Roles that cycle in the hero section
-  roles: ["Software Engineer","AWS Certified Solution Architect", "Cloud Engineer", "AI Engineer", "Full-Stack Developer",],
+  roles: ["AI Researcher", "Software Engineer", "AWS Certified Solution Architect", "Cloud Engineer", "AI Engineer", "Full-Stack Developer"],
 
   // Hero stats row
   stats: [
