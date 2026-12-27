@@ -1,11 +1,12 @@
 import {
-  SiJavascript, SiTypescript, SiPython, SiCplusplus,
+  SiJavascript, SiTypescript, SiPython, SiCplusplus, SiRust,
   SiReact, SiNextdotjs, SiRedux, SiMui, SiTailwindcss, SiBootstrap,
-  SiNestjs, SiExpress, SiNodedotjs, SiSpring, SiDocker,
-  SiPostgresql, SiMongodb, SiRedis,
-  SiTensorflow, SiNumpy, SiOpencv, SiGithub,
+  SiNestjs, SiExpress, SiNodedotjs, SiSpring, SiDocker, SiFastapi,
+  SiPostgresql, SiMongodb, SiRedis, SiJest, SiVitest,
+  SiPytorch, SiTensorflow, SiNumpy, SiOpencv, SiGradio, SiModelcontextprotocol, SiGithub,
 } from 'react-icons/si';
-import { RiSpeakAiFill } from 'react-icons/ri';
+import { RiSpeakAiFill, RiRobot2Fill, RiChatAiFill } from 'react-icons/ri';
+import { FaTheaterMasks } from 'react-icons/fa';
 import { techCategories } from '../data/mockData';
 import SectionHeader from './SectionHeader';
 
@@ -16,6 +17,7 @@ const ICON_MAP = {
   "Python":              { Icon: SiPython,      color: "#3776AB" },
   "Java":                { Icon: null,          color: "#E76F00" },
   "C / C++":             { Icon: SiCplusplus,   color: "#00599C" },
+  "Rust":                { Icon: SiRust,        color: "#B7410E" },
   "Assembly":            { Icon: null,          color: "#6B7280" },
   // Frontend
   "React":               { Icon: SiReact,       color: "#61DAFB" },
@@ -28,6 +30,7 @@ const ICON_MAP = {
   "NestJS":              { Icon: SiNestjs,      color: "#E0234E" },
   "ExpressJS":           { Icon: SiExpress,     color: "#444444" },
   "Node.js":             { Icon: SiNodedotjs,   color: "#339933" },
+  "FastAPI":             { Icon: SiFastapi,     color: "#009688" },
   "Java Spring":         { Icon: SiSpring,      color: "#6DB33F" },
   "AWS":                 { Icon: null,          color: "#FF9900" },
   "Docker":              { Icon: SiDocker,      color: "#2496ED" },
@@ -35,15 +38,21 @@ const ICON_MAP = {
   "PostgreSQL":          { Icon: SiPostgresql,  color: "#4169E1" },
   "MongoDB":             { Icon: SiMongodb,     color: "#47A248" },
   "Redis":               { Icon: SiRedis,       color: "#DC382D" },
+  // Testing
+  "Jest":                { Icon: SiJest,        color: "#C21325" },
+  "Playwright":          { Icon: FaTheaterMasks, color: "#2EAD33" },
+  "Vitest":              { Icon: SiVitest,      color: "#6E9F18" },
   // AI & Automation
+  "PyTorch":             { Icon: SiPytorch,     color: "#EE4C2C" },
+  "Gradio":              { Icon: SiGradio,      color: "#F97316" },
   "TensorFlow":          { Icon: SiTensorflow,  color: "#FF6F00" },
   "NumPy":               { Icon: SiNumpy,       color: "#4DABCF" },
   "OpenCV":              { Icon: SiOpencv,      color: "#5C3EE8" },
   "Claude Code":         { Icon: null,          color: "#C97435" },
   "GitHub Copilot":      { Icon: SiGithub,      color: "#181717" },
-  "Prompt Engineering":  { Icon: null,          color: "#7C3AED" },
-  "Agent Orchestration": { Icon: null,          color: "#0EA5E9" },
-  "MCP Server":          { Icon: null,          color: "#10B981" },
+  "Prompting":           { Icon: RiChatAiFill,  color: "#7C3AED" },
+  "AI Agents":           { Icon: RiRobot2Fill,  color: "#0EA5E9" },
+  "MCP Server":          { Icon: SiModelcontextprotocol, color: "#10B981" },
   "NLP":                 { Icon: RiSpeakAiFill, color: "#7C3AED" },
 };
 

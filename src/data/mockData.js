@@ -126,7 +126,7 @@ export const projects = [
     subtitle:    "AI assistant for card-dispute intake",
     year:        "2026",
     description:
-      "DARLA guides bank cardholders through Visa and Mastercard disputes. It reads the uploaded bank statement, asks follow-up questions, assesses receipts and photos with a vision LLM, and gives a bank reviewer a case summary with a recommendation and decision trace. It reached 89.1% correct case outcomes on 165 test conversations, with 100% precision on cases sent to reviewers. I built the LLM customer simulator and evaluation pipeline: a model plays cardholders across 96 scenarios and 7 personas against DARLA's real pipeline, with an LLM judge checking its behaviour. I also built the Next.js frontend and deployed the app on Render and Vercel.",
+      "DARLA guides bank cardholders through Visa and Mastercard disputes. It reads the uploaded bank statement, asks follow-up questions, assesses receipts and photos with a vision LLM, and gives a bank reviewer a case summary with a recommendation and decision trace. It reached 89.1% correct case outcomes on 165 test conversations, with 100% precision on cases sent to reviewers, and captured 97% of required facts, vs 22% for a static bank dispute form. I built the LLM customer simulator and evaluation pipeline: a model plays cardholders across 96 scenarios and 7 personas against DARLA's real pipeline, with an LLM judge checking its behaviour. I also built the Next.js frontend and deployed the app on Render and Vercel.",
     tags: ["Next.js", "FastAPI", "Python", "Claude API", "LangWatch Scenario", "Docker", "Render", "Vercel"],
     link:  "https://darla-comp3110.vercel.app/",
     video: "https://drive.google.com/file/d/1tuLml26MdHUQ-7KFVAY39HsKGknRM7_x/preview",
@@ -188,7 +188,7 @@ export const projects = [
 export const techCategories = [
   {
     label: "Languages",
-    items: ["JavaScript", "TypeScript", "Python", "Java", "C / C++", "Assembly"],
+    items: ["JavaScript", "TypeScript", "Python", "Java", "C / C++", "Rust", "Assembly"],
   },
   {
     label: "Frontend & Frameworks",
@@ -196,15 +196,19 @@ export const techCategories = [
   },
   {
     label: "Backend & Infrastructure",
-    items: ["NestJS", "ExpressJS", "Node.js", "Java Spring", "AWS", "Docker"],
+    items: ["NestJS", "ExpressJS", "Node.js", "FastAPI", "Java Spring", "AWS", "Docker"],
   },
   {
     label: "Databases",
     items: ["PostgreSQL", "MongoDB", "Redis"],
   },
   {
+    label: "Testing",
+    items: ["Jest", "Playwright", "Vitest"],
+  },
+  {
     label: "AI & Automation",
-    items: ["NLP", "TensorFlow", "NumPy", "OpenCV", "Claude Code", "GitHub Copilot"],
+    items: ["PyTorch", "TensorFlow", "NLP", "NumPy", "OpenCV", "Gradio", "MCP Server", "AI Agents", "Prompting", "Claude Code", "GitHub Copilot"],
   },
 ];
 
