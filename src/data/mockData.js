@@ -38,7 +38,7 @@ export const personalInfo = {
   location: "Sydney, Australia",
 
   // Roles that cycle in the hero section
-  roles: ["AI Researcher", "Software Engineer", "AWS Certified Solution Architect", "Cloud Engineer", "AI Engineer", "Full-Stack Developer"],
+  roles: ["AI Researcher", "Software Engineer", "AWS Certified Solutions Architect", "Cloud Engineer", "AI Engineer", "Full-Stack Developer"],
 
   // Hero stats row
   stats: [
@@ -50,8 +50,8 @@ export const personalInfo = {
   // CTA links
   links: {
     github:   "https://github.com/Lolmantran",
-    linkedin: "https://www.linkedin.com/in/nam-khanh-tran-26b543326/",
-    email:    "Namkhanh.tran2310@gmail.com",
+    linkedin: "https://www.linkedin.com/in/kei-tran/",
+    email:    "namkhanh.tran2310@gmail.com",
     cv:         cvFile,
     transcript: transcriptFile,
   },
